@@ -28,7 +28,7 @@ Allow users to easily take notes on their phone
 Anyone with a thought they want to capture.
 
 #### Experience
-[how will your users interact with this app?]
+Users are able to see their notes in a simple, elegant list. 
 
 [Back to top ^](#)
 
@@ -37,21 +37,24 @@ Anyone with a thought they want to capture.
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* List of notes
+* Display note editor
 
 #### External services
-* [list which APIs or external services will your app use?]
+* Realm
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * ListNotesTableViewCell
 * View Controllers
-  * [list all view controllers you will need]
+  * ListNotesTableViewController
+  * DisplayNoteViewController
 * Other Classes
-  * [list any other classes you will need]
+  * RealmHelper
+  * NSDate+ConvertToString
 
 #### Data models
-* [list all Parse data models your app will need]
+* Note
 
 [Back to top ^](#)
 
